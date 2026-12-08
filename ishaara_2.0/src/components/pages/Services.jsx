@@ -11,7 +11,7 @@ export default function Services() {
       <section id="services" style={{ backgroundColor:'#fff', paddingTop: '9.6%',justifyContent: 'center', alignItems: 'center',textAlign:'center'}}>
     <div style={{fontFamily: 'Inter' }}>
         <div className='s-title'>
-        NO WORRIES , ISHAARA AI WILL BRIDGE <br/>THE GAP FOR YOU
+        NO WORRIES , SIGNFORALL WILL BRIDGE <br/>THE GAP FOR YOU
         </div>
         <div className='s-container'> 
             {/* Card 1*/}
